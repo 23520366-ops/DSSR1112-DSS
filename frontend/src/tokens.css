@@ -1,0 +1,78 @@
+/* Tự sinh từ tokens.json bởi scripts/gen-tokens.mjs. Không sửa tay. */
+:root {
+  --bg: #FAFAF7;
+  --surface: #FFFFFF;
+  --surface-2: #F3F2EE;
+  --line: #E4E2DC;
+  --line-strong: #CFCCC4;
+  --ink: #1F2328;
+  --muted: #5C6370;
+  --faint: #8A8F98;
+  --accent: #1F3A5F;
+  --on-accent: #FFFFFF;
+  --accent-soft: #E9EDF3;
+  --warn: #B45309;
+  --warn-bg: #FFF4E5;
+  --ok: #2F6B4F;
+  --ok-bg: #EAF3EE;
+  --bad: #A23B3B;
+  --bad-bg: #FBECEC;
+  --sup-a1: #1F3A5F;
+  --sup-a2: #E09F3E;
+  --sup-a3: #B8BEC6;
+  --sup-a4: #3E8E82;
+  --sup-x0: #7A6A56;
+  --sup-x1: #5E6B7D;
+}
+[data-theme="dark"] {
+  --bg: #111418;
+  --surface: #1A1F25;
+  --surface-2: #151A1F;
+  --line: #2A3038;
+  --line-strong: #3A424C;
+  --ink: #E6E8EB;
+  --muted: #9BA3AE;
+  --faint: #9BA3AE;
+  --accent: #E0A458;
+  --on-accent: #111418;
+  --accent-soft: #2B251C;
+  --warn: #F0B35A;
+  --warn-bg: #2B2316;
+  --ok: #6FBF9A;
+  --ok-bg: #16261F;
+  --bad: #E07A7A;
+  --bad-bg: #2C1B1C;
+  --sup-a1: #7F9CC6;
+  --sup-a2: #E09F3E;
+  --sup-a3: #B8BEC6;
+  --sup-a4: #3E8E82;
+  --sup-x0: #B39C80;
+  --sup-x1: #93A1B5;
+}
+@media print {
+:root, [data-theme="dark"] {
+  --bg: #FFFFFF;
+  --surface: #FFFFFF;
+  --surface-2: #F3F2EE;
+  --line: #E4E2DC;
+  --line-strong: #CFCCC4;
+  --ink: #1F2328;
+  --muted: #5C6370;
+  --faint: #8A8F98;
+  --accent: #1F3A5F;
+  --on-accent: #FFFFFF;
+  --accent-soft: #E9EDF3;
+  --warn: #B45309;
+  --warn-bg: #FFF4E5;
+  --ok: #2F6B4F;
+  --ok-bg: #EAF3EE;
+  --bad: #A23B3B;
+  --bad-bg: #FBECEC;
+  --sup-a1: #1F3A5F;
+  --sup-a2: #E09F3E;
+  --sup-a3: #B8BEC6;
+  --sup-a4: #3E8E82;
+  --sup-x0: #7A6A56;
+  --sup-x1: #5E6B7D;
+}
+}

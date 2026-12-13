@@ -1,0 +1,16 @@
+code,name,group,type,description
+C1,Giá pin,Kinh tế,1,Mức giá pin của nhà cung cấp (dữ liệu bài báo đã chuyển sang thang càng cao càng tốt)
+C2,Chi phí vận chuyển,Kinh tế,1,Chi phí đưa pin tới trạm (đã chuyển đổi: điểm cao nghĩa là chi phí thấp)
+C3,Năng lực tài chính,Kinh tế,1,Sức khỏe tài chính và khả năng duy trì hợp tác lâu dài
+C4,Phát thải ô nhiễm,Môi trường,1,Mức phát thải trong sản xuất (đã chuyển đổi: điểm cao nghĩa là ít phát thải)
+C5,Tiêu thụ tài nguyên,Môi trường,1,Mức tiêu thụ tài nguyên (đã chuyển đổi: điểm cao nghĩa là tiết kiệm)
+C6,Tiêu chí môi trường C6,Môi trường,1,Bài báo không nêu tên đầy đủ; thuộc nhóm Môi trường
+C7,Tiêu chí xã hội C7,Xã hội,1,Bài báo không nêu tên đầy đủ; thuộc nhóm Xã hội
+C8,Tiêu chí xã hội C8,Xã hội,1,Bài báo không nêu tên đầy đủ; thuộc nhóm Xã hội
+C9,Tiêu chí xã hội C9,Xã hội,1,Bài báo không nêu tên đầy đủ; thuộc nhóm Xã hội
+C10,Năng lực nghiên cứu và đổi mới,Kỹ thuật,1,Khả năng R&D và cải tiến công nghệ pin
+C11,Chất lượng và an toàn pin,Kỹ thuật,1,Độ bền và mức an toàn của pin
+C12,Đa dạng sản phẩm,Kỹ thuật,1,Số dòng pin có thể cung cấp
+C13,Thời gian giao hàng,Dịch vụ,-1,Giả thuyết: tiêu chí chi phí (càng thấp càng tốt) - kiểm chứng ngược bằng kết quả bài báo
+C14,Thời hạn bảo hành,Dịch vụ,1,Thời gian bảo hành pin
+C15,Chính sách đổi trả,Dịch vụ,1,Mức linh hoạt khi đổi trả pin lỗi

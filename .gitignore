@@ -1,0 +1,7 @@
+.venv/
+node_modules/
+frontend/dist/
+backend/dss.db
+e2e/test-results/
+e2e/playwright-report/
+__pycache__/
